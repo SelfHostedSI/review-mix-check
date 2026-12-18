@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "review-mix-check"
+version = "1.0.0"
+description = "Exact Kitagawa / Simpson's Paradox rating-drop decomposer for public app review CSVs."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.13"
+authors = [{ name = "Steven Kramp" }]
+dependencies = []
+
+[project.urls]
+Homepage = "https://www.stevenkramp.de/app-review-check/"
+Repository = "https://github.com/SelfHostedSI/review-mix-check"
+
+[project.scripts]
+review-mix-check = "review_mix_check:main"
+[tool.setuptools]
+py-modules = ["review_mix_check"]
